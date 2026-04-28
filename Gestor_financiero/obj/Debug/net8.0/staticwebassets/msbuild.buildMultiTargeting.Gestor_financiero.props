@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/Gestor_financiero.props" />
+</Project>
